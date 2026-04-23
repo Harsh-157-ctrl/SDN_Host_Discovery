@@ -32,5 +32,5 @@ To run this simulation, you will need a Linux environment (Ubuntu is highly reco
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-github-repo-url>
-   cd <your-repo-folder>
+   git clone [https://github.com/Harsh-157-ctrl/SDN_Host_Discovery.git](https://github.com/Harsh-157-ctrl/SDN_Host_Discovery.git)
+   cd SDN_Host_Discovery
